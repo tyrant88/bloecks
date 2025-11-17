@@ -1,6 +1,6 @@
 package: bloecks
 version: '4.0.2'
-author: 'Friends Of REDAXO'
+author: Friends Of REDAXO
 supportpage: https://github.com/FriendsOfREDAXO/bloecks
 
 page:
@@ -11,6 +11,10 @@ page:
     subpages:
         overview:
             title: 'translate:overview'
+        dragndrop:
+            title: 'translate:dragndrop_navigation'
+            perm: admin
+            pjax: false
         docs:
             title: translate:docs
             subPath: README.developers.md

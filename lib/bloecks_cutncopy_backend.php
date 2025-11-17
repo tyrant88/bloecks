@@ -51,7 +51,7 @@ class bloecks_cutncopy_backend extends bloecks_backend
         }
 
         // call the addon init function - see blocks_backend:init() class
-        parent::init($ep);
+        //parent::init($ep);
     }
 
     /**
@@ -170,12 +170,12 @@ class bloecks_cutncopy_backend extends bloecks_backend
      */
     public static function process(rex_extension_point $ep)
     {
-        $function = rex_request('bloecks', 'string', null);
+        $function = rex_request('bloecks', 'string', '');
         $slice_id = rex_request('slice_id', 'int', 0);
         $revision = rex_request('revision', 'int', 0);
         $action = rex_request('cuc_action', 'string', null);
 
-        if ($function === static::plugin()->getName()) {
+        if (!is_null($action) && str_contains(static::class, $function)) {
             if (!empty($action)) {
                 $action .= 'Slice';
             }

@@ -20,7 +20,7 @@ class bloecks_dragndrop_backend extends bloecks_backend
         rex_extension::register('SLICE_SHOW_BLOECKS_BE', ['bloecks_dragndrop_backend', 'showSlice']);
 
         // call the addon init function - see blocks_backend:init() class
-        parent::init($ep);
+        //parent::init($ep);
     }
 
     /**

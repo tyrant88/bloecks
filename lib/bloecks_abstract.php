@@ -25,9 +25,6 @@ abstract class bloecks_abstract
      */
     public static function package()
     {
-        if ($plugin = static::plugin()) {
-            return $plugin;
-        }
         if ($addon = static::addon()) {
             return $addon;
         }
